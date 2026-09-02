@@ -1,0 +1,1 @@
+https://github.com/igor1fontes-Panda/ia-admin-adjunta.wiki.git
